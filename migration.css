@@ -87,3 +87,7 @@ html{overflow-x:hidden;overflow-y:auto}
  .lightbox-stage>iframe{height:min(33.75vw,calc(100dvh - 180px))}
  .lightbox-controls{height:56px}
 }
+
+/* Research opens directly onto the artwork without a visible title. */
+.portfolio-lightbox.research-gallery .lightbox-title{display:none}
+.portfolio-lightbox.research-gallery .lightbox-top{height:0;padding:0}
