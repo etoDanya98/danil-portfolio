@@ -63,7 +63,7 @@ html{overflow-x:hidden;overflow-y:auto}
 /* Keep the gallery heading beside its media rather than at the screen edge. */
 .portfolio-lightbox[open]{display:flex;flex-direction:column;justify-content:center;align-items:center;box-sizing:border-box;padding:max(88px,calc(env(safe-area-inset-top) + 72px)) 0 max(82px,calc(env(safe-area-inset-bottom) + 70px))}
 .lightbox-top{position:relative;display:flex;justify-content:center;align-items:center;flex:none;width:100%;height:auto;box-sizing:border-box;padding:16px 76px 24px;gap:0}
-.lightbox-title{display:block;max-width:100%;font-size:21px;font-weight:400;line-height:1.15;text-align:center;overflow-wrap:anywhere}
+.lightbox-title{display:block;max-width:100%;font-size:10.5px;font-weight:400;line-height:1.15;text-align:center;overflow-wrap:anywhere}
 .lightbox-close{position:absolute;right:max(24px,env(safe-area-inset-right));bottom:calc(100% + 12px);display:grid;place-items:center;width:48px;height:48px;padding:0;font-size:0}
 .lightbox-close:before,.lightbox-close:after{content:"";position:absolute;width:25px;height:2px;background:currentColor;border-radius:2px;transform:rotate(45deg)}
 .lightbox-close:after{transform:rotate(-45deg)}
@@ -81,7 +81,7 @@ html{overflow-x:hidden;overflow-y:auto}
 @media(max-height:500px){
  .portfolio-lightbox[open]{padding-top:48px;padding-bottom:60px}
  .lightbox-top{padding:8px 64px 12px}
- .lightbox-title{font-size:14px}
+ .lightbox-title{font-size:7px}
  .lightbox-close{bottom:auto;top:0;width:40px;height:40px;min-width:40px;min-height:40px}
  .lightbox-stage>img,.lightbox-stage>video{max-height:calc(100dvh - 180px)}
  .lightbox-stage>iframe{height:min(33.75vw,calc(100dvh - 180px))}
